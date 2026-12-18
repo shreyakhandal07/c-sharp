@@ -1,0 +1,16 @@
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.AssemblyInfoInputs.cache
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.AssemblyInfo.cs
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.csproj.CoreCompileInputs.cache
+C:\newconsoleapp\bin\Debug\net11.0\newconsoleapp.exe
+C:\newconsoleapp\bin\Debug\net11.0\newconsoleapp.deps.json
+C:\newconsoleapp\bin\Debug\net11.0\newconsoleapp.runtimeconfig.json
+C:\newconsoleapp\bin\Debug\net11.0\newconsoleapp.runtimeconfig.dev.json
+C:\newconsoleapp\bin\Debug\net11.0\newconsoleapp.dll
+C:\newconsoleapp\bin\Debug\net11.0\newconsoleapp.pdb
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.dll
+C:\newconsoleapp\obj\Debug\net11.0\refint\newconsoleapp.dll
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.pdb
+C:\newconsoleapp\obj\Debug\net11.0\newconsoleapp.genruntimeconfig.cache
+C:\newconsoleapp\obj\Debug\net11.0\ref\newconsoleapp.dll
+C:\newconsoleapp\obj\Debug\net11.0\newconso.ED92C84F.Up2Date
